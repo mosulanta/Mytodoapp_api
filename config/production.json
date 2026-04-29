@@ -1,0 +1,6 @@
+{
+  "Appname": "Todo App",
+  "serverUrl": "http://localhost:8000",
+  "PORT": 8000,
+  "appSecret": "myProductionSuperSecretKeyhnnjjjfghmkm,ki7t6gjkiy6ythjji"
+}
